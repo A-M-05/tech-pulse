@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-15T11:47:23.847779+00:00",
+  "generated_at": "2026-12-21T22:19:43.554995+00:00",
   "items": [
     {
-      "id": "f75bb34ebc0e",
-      "title": "Fujifilm issues warning as vibe-coded firmware goes viral",
+      "id": "70e02b673f88",
+      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises \u2014then cashing in on it",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
+      "published": "2026-12-21T21:55:48+00:00",
+      "summary": "Microsoft CEO Satya Nadella criticized AI laboratories for both creating current cybersecurity crises and profiting from them. He expressed these concerns in a blog post on Sunday.",
+      "category": "company-news",
+      "blurb": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
+    },
+    {
+      "id": "6ffc80923da9",
+      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
+      "published": "2026-12-21T21:46:02+00:00",
+      "summary": "Syitren has released the N200, a Bluetooth speaker featuring a retro design. It is intended to add an early-Internet-era aesthetic to office desk setups.",
+      "category": "hardware",
+      "blurb": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+    },
+    {
+      "id": "53456defbf44",
+      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
       "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
-      "published": "2026-12-15T11:30:59+00:00",
-      "summary": "Fujifilm is warning photographers against installing non-genuine firmware on their digital cameras. The company claims that such modifications, which have gained popularity due to new AI coding tools, can damage their devices.",
+      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
+      "published": "2026-12-21T21:42:20+00:00",
+      "summary": "The Linux 7.4 kernel update brings HDMI 2.1 support to certain AMD graphics cards, enabling higher resolutions and refresh rates. This update includes features like VRR and Auto Low Latency Mode for an improved display experience.",
       "category": "software",
-      "blurb": "Custom camera firmware has exploded in popularity with the advent of accessible AI coding tools, but Fujifilm is dissuading photographers from jumping on the trend. In a statement released on Monday, Fujifilm warns that users who modify specifications or install anything other than \"Genuine Software\" on its digital cameras may \"cause damage\" to the device [&#8230;]"
+      "blurb": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]"
     },
     {
-      "id": "9b92458bed88",
-      "title": "Shine Fusion raises over $300M for its unorthodox path to fusion power",
+      "id": "28eeadd25a8b",
+      "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/15/shine-fusion-raises-over-300m-for-its-unorthodox-path-to-fusion-power/",
-      "published": "2026-12-15T11:00:00+00:00",
-      "summary": "Shine Fusion has successfully raised over $300 million for its fusion power project. Despite not planning to build a demonstration plant, the company continues to attract investor support.",
-      "category": "company-news",
-      "blurb": "Shine Fusion isn't building a demonstration power plant, and it doesn't plan to anytime soon. But investors like its approach to fusion power anyway."
-    },
-    {
-      "id": "89dd1f8e36b1",
-      "title": "Star Trek chief Alex Kurtzman officially steps down",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
-      "published": "2026-12-15T09:47:05+00:00",
-      "summary": "Alex Kurtzman, who has been in charge of Star Trek's streaming era, has officially stepped down from his position. His departure marks a significant change for the franchise's leadership.",
-      "category": "company-news",
-      "blurb": "Alex Kurtzman, who has overseen almost all of Star Trek's streaming era, is out."
-    },
-    {
-      "id": "24023f19a71e",
-      "title": "Apple's Siri AI is now on HomePod mini 2",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
-      "published": "2026-12-15T03:53:29+00:00",
-      "summary": "Apple has released HomePod Software 27.3, which introduces Siri AI capabilities to the HomePod mini 2. This update brings enhanced smart functionality to the compact speaker.",
-      "category": "software",
-      "blurb": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2."
-    },
-    {
-      "id": "28fb32eadc6e",
-      "title": "UK orders Meta to open WhatsApp to third-party AI agents",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
-      "published": "2026-12-15T02:44:35+00:00",
-      "summary": "The UK's competition regulator is investigating Meta over potential anti-competitive behavior. The probe focuses on whether the company is preventing rival AI agents from accessing the WhatsApp platform.",
-      "category": "ai",
-      "blurb": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp."
-    },
-    {
-      "id": "9aa9ddae3048",
-      "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
-      "published": "2026-12-15T01:30:00+00:00",
-      "summary": "Users can customize the vibration intensity of their Apple Watch's Taptic Engine to suit their preferences. This feature helps manage notification feedback for users who find default settings too gentle or too strong.",
-      "category": "hardware",
-      "blurb": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite."
-    },
-    {
-      "id": "34bcc91bb8c4",
-      "title": "Oracle said it immediately sold Microsoft\u2019s abandoned GPUs",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
-      "published": "2026-12-15T01:06:42+00:00",
-      "summary": "Oracle has confirmed that Microsoft terminated a major cloud contract involving GPUs. The database provider stated that it successfully sold off the abandoned hardware assets for a profit.",
-      "category": "company-news",
-      "blurb": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh."
-    },
-    {
-      "id": "aa83af113eb3",
-      "title": "Oracle thumbs its nose at AI bears, says it\u2019s \u2018fully funded\u2019 through 2030 for its AI build-out",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
-      "published": "2026-12-15T00:46:47+00:00",
-      "summary": "Oracle maintains it is fully funded to continue its AI infrastructure build-out through 2030 despite concerns over capital expenditure. The company remains committed to its AI strategy despite a gap between spending and current revenue.",
-      "category": "company-news",
-      "blurb": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue."
-    },
-    {
-      "id": "b13643a7929b",
-      "title": "5 of the most common issues with Starlink internet",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
-      "published": "2026-12-15T00:30:00+00:00",
-      "summary": "Common issues affecting Starlink internet performance include physical factors like snow accumulation and dish placement. Users can optimize their connection by addressing these installation and environmental concerns.",
-      "category": "hardware",
-      "blurb": "From snow buildup to dish placement, here are some tips to improve your Starlink connection."
-    },
-    {
-      "id": "450561f7cb87",
-      "title": "What are considered good specs for a power bank?",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
-      "published": "2026-12-15T00:00:00+00:00",
-      "summary": "When choosing a power bank, features like USB-C support and rapid-charging compatibility are essential. These specifications are increasingly important for modern smartphones.",
-      "category": "hardware",
-      "blurb": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities."
-    },
-    {
-      "id": "374e4712c758",
-      "title": "4 reasons why an HDMI cable might not always be your best option",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
-      "published": "2026-12-14T23:30:00+00:00",
-      "summary": "While HDMI is the industry standard for connectivity, it may not be the optimal choice for every setup. Depending on individual requirements, alternative connection methods might offer better performance.",
-      "category": "hardware",
-      "blurb": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit."
-    },
-    {
-      "id": "ea08f0eeeb30",
-      "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
-      "published": "2026-12-14T23:29:12+00:00",
-      "summary": "A coalition of 24 state attorneys general has filed a lawsuit to stop a federal rule that would permit sports gambling on prediction markets. The legal challenge targets the Commodity Futures Trading Commission's recent actions regarding platforms like Polymarket.",
+      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
+      "published": "2026-12-21T21:41:00+00:00",
+      "summary": "Venture capital practices have evolved over the last decade, with firms moving faster and performing less due diligence. They are increasingly settling for smaller equity stakes in startups despite rising valuations.",
       "category": "other",
-      "blurb": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on Monday, attorneys general from New York, Ohio, Arizona, Pennsylvania, and others claim the Commodity Futures Trading Commission (CFTC) [&#8230;]"
+      "blurb": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
     },
     {
-      "id": "2d11116426ae",
-      "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+      "id": "3dba3987313e",
+      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
-      "published": "2026-12-14T23:13:28+00:00",
-      "summary": "Kodiak AI has begun daily commercial driverless trucking operations on Texas highways. The semi-trucks are moving goods for Ikea without a human operator present in the vehicle.",
+      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+      "published": "2026-12-21T21:35:40+00:00",
+      "summary": "OpenAI has introduced a new cybersecurity-focused model designed to assist defenders in patching systems more efficiently. This release follows feedback and complaints from enterprise users regarding current restrictions.",
       "category": "ai",
-      "blurb": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel."
+      "blurb": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
     },
     {
-      "id": "ba9087f8d078",
-      "title": "How long do SSDs typically last?",
+      "id": "04fa48a65631",
+      "title": "Epic Games bans the use of its game code and content for AI training",
       "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
-      "published": "2026-12-14T23:00:00+00:00",
-      "summary": "SSDs offer greater durability than traditional hard disk drives for everyday computing tasks. While they are not permanent, they are designed to provide years of reliable service.",
+      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
+      "published": "2026-12-21T21:33:20+00:00",
+      "summary": "Epic Games has prohibited the use of its proprietary game code and content for training AI systems. However, the company continues to utilize AI internally for its own development processes.",
+      "category": "ai",
+      "blurb": "But the company's still using AI to make its own stuff."
+    },
+    {
+      "id": "cb715a564bc6",
+      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "published": "2026-12-21T21:31:09+00:00",
+      "summary": "EV startup Slate Auto has begun production of its low-cost, stripped-down electric pickup truck. The company, which is backed by high-profile investors including Jeff Bezos, emerged from stealth less than two years ago.",
       "category": "hardware",
-      "blurb": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks."
+      "blurb": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message &#8220;Production is rolling. Next up: your turn to [&#8230;]"
     },
     {
-      "id": "7b20c8fa65c9",
-      "title": "Kodiak launches daily driverless freight runs in Texas",
+      "id": "0eb25838fefd",
+      "title": "How the RAM crisis is destroying budget-friendly tech",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
+      "published": "2026-12-21T21:00:00+00:00",
+      "summary": "Rising RAM costs are negatively impacting the availability of affordable technology. This trend suggests that the era of budget-friendly Android smartphones may be coming to an end.",
+      "category": "hardware",
+      "blurb": "The days of the cheap Android smartphone are coming to an end."
+    },
+    {
+      "id": "1d1443ad36a5",
+      "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
       "source": "The Verge",
-      "url": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
-      "published": "2026-12-14T22:00:00+00:00",
-      "summary": "Kodiak AI has launched daily driverless freight shipments for Ikea between Dallas and Houston. This transition to removing the safety driver follows extensive testing across 800,000 miles.",
-      "category": "ai",
-      "blurb": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place December 5th, capping four years of supervised testing across 800,000 miles and nearly 1,400 loads between the two companies. With this milestone, [&#8230;]"
-    },
-    {
-      "id": "06e3f3b909d8",
-      "title": "Claude can build widgets for iOS and Android devices",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
-      "published": "2026-12-14T21:21:53+00:00",
-      "summary": "Claude now offers a beta feature that allows users to create widgets for iOS and Android. Availability and functionality may depend on the user's specific plan limits.",
-      "category": "ai",
-      "blurb": "The feature is in beta, but its utility may vary depending on your plan's usage limits."
-    },
-    {
-      "id": "394e765f6007",
-      "title": "Where did the Roku Channel go? Here's what you need to know",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
-      "published": "2026-12-14T21:00:00+00:00",
-      "summary": "Users concerned about the disappearance of the Roku Channel can be assured that the service is still active. The channel has not been removed from the platform.",
-      "category": "software",
-      "blurb": "Where did the Roku Channel go? It hasn't actually disappeared."
-    },
-    {
-      "id": "1d165beb6bd7",
-      "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
-      "published": "2026-12-14T20:55:53+00:00",
-      "summary": "Court documents reveal that Meta is planning significant investments to acquire books for AI training purposes. This initiative, known as Project Vellum, involves widespread scanning of published works.",
-      "category": "ai",
-      "blurb": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works."
-    },
-    {
-      "id": "e5a75c64fc58",
-      "title": "The EPA is about to pull the plug on 30 years of environmental records",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
-      "published": "2026-12-14T20:48:44+00:00",
-      "summary": "The EPA plans to shut down its searchable environmental web archive at the end of the year. Advocates warn that this move threatens access to three decades of critical historical records.",
+      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
+      "published": "2026-12-21T20:50:41+00:00",
+      "summary": "NASA has released the final images captured by the Mars Odyssey orbiter before its mission concluded on December 7th. The collection includes photos of landmarks like the Gale Crater, marking the end of a 25-year mission.",
       "category": "other",
-      "blurb": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates pushing to keep the archive alive. There were plans in 2022, during the Biden administration, to sunset the archive as a way to save [&#8230;]"
+      "blurb": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]"
     },
     {
-      "id": "84ba1eb00f30",
-      "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+      "id": "b0e7b232a28f",
+      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-      "published": "2026-12-14T20:41:52+00:00",
-      "summary": "Perplexity has reached a $35 billion valuation following a new investment round that included participation from Nvidia. The company's focus on enterprise-level AI solutions is reportedly driving its success.",
+      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "published": "2026-12-21T20:14:47+00:00",
+      "summary": "Google attributed the deletion of a recent blog post regarding AI search and traffic declines to an editorial lapse. The company stated the post was framed too broadly and did not align with its official Search team guidance.",
+      "category": "company-news",
+      "blurb": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
+    },
+    {
+      "id": "03f0f5320e88",
+      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
+      "published": "2026-12-21T19:30:00+00:00",
+      "summary": "Anthropic has launched updated versions of its Sonnet and Opus AI models, which feature enhanced 3D capabilities. Despite these improvements, the pricing for both models remains unchanged.",
       "category": "ai",
-      "blurb": "Perplexity's pivot to enterprise AI is working."
+      "blurb": "Pricing will remain the same for both models."
+    },
+    {
+      "id": "2f234f5e40a3",
+      "title": "AT&T will pay out millions of dollars following two massive data breaches",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
+      "published": "2026-12-21T19:22:04+00:00",
+      "summary": "AT&T has agreed to pay millions of dollars to settle allegations regarding its failure to protect customer data. This payout follows two significant data breaches experienced by the company.",
+      "category": "company-news",
+      "blurb": "This is to settle allegations that the company failed to protect customer data."
+    },
+    {
+      "id": "60c0e7ed2f24",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "Anthropic has released new Claude 5.6 models while simultaneously implementing controversial restrictions on how their technology can be used for AI research. The company markets these new models as being more capable for professional and coding tasks.",
+      "category": "ai",
+      "blurb": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]"
+    },
+    {
+      "id": "59ca02661061",
+      "title": "Why this Nintendo handheld console was rarely seen in the US",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
+      "published": "2026-12-21T19:00:00+00:00",
+      "summary": "This article explores the history of a rare Nintendo handheld console that was released between the original Gameboy and the Gameboy Color. The device saw very limited distribution within the United States.",
+      "category": "other",
+      "blurb": "Between the Gameboy and the Gameboy Color, there was another variant."
+    },
+    {
+      "id": "3f2e6140e17e",
+      "title": "How much does a refurbished PlayStation 5 typically cost?",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
+      "published": "2026-12-21T18:15:00+00:00",
+      "summary": "This piece examines the cost of refurbished PlayStation 5 consoles. It provides insights into whether buying refurbished is a worthwhile option compared to other purchasing alternatives.",
+      "category": "hardware",
+      "blurb": "Is a refurbished PS5 worth buying? What are your other options?"
+    },
+    {
+      "id": "26f65af84593",
+      "title": "Another AI employee leaves Google over frontier pacing concerns",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
+      "published": "2026-12-21T18:13:37+00:00",
+      "summary": "A Google DeepMind researcher has resigned, citing concerns over the rapid pace of frontier AI development. The researcher is advocating for government intervention to slow development, warning that current safety mechanisms may soon become obsolete.",
+      "category": "ai",
+      "blurb": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
+    },
+    {
+      "id": "0709c648c56e",
+      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
+      "published": "2026-12-21T18:05:35+00:00",
+      "summary": "OpenAI is actively seeking collaboration partners to test GPT-Ada, a powerful AI model that has not yet been released. This initiative aims to gather feedback on the model's capabilities.",
+      "category": "ai",
+      "blurb": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
+    },
+    {
+      "id": "859a6ef5ca0c",
+      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
+      "published": "2026-12-21T17:57:29+00:00",
+      "summary": "Amazon's Kindle Paperwhite is currently available at its lowest price ever, following a $30 discount at major retailers. The promotion comes as shoppers look for last-minute gifts ahead of the holiday season.",
+      "category": "hardware",
+      "blurb": "With Christmas just days away, it\u2019s getting harder to find gifts on sale that\u2019ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon\u2019s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]"
+    },
+    {
+      "id": "aeb89b9906aa",
+      "title": "5 ways your AirPods changed with iOS 27",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
+      "published": "2026-12-21T17:45:00+00:00",
+      "summary": "This article details five specific updates and feature improvements introduced for AirPods with the launch of iOS 27. It outlines how the software update enhances the user experience for the wearable devices.",
+      "category": "software",
+      "blurb": "What new features does iOS 27 bring to your AirPods?"
+    },
+    {
+      "id": "8f47520dc9a1",
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "published": "2026-12-21T17:42:29+00:00",
+      "summary": "Proton has launched a new privacy-focused AI translation service that competes with Google Translate. The tool supports 75 languages and promises not to retain user data or utilize it for AI training purposes.",
+      "category": "ai",
+      "blurb": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
     }
   ]
 }
