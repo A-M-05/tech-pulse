@@ -1,205 +1,205 @@
 {
-  "generated_at": "2026-12-21T22:19:43.554995+00:00",
+  "generated_at": "2026-12-29T00:02:33.713544+00:00",
   "items": [
     {
-      "id": "70e02b673f88",
-      "title": "Microsoft CEO blasts AI labs for creating a cybersecurity crises \u2014then cashing in on it",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/microsoft-ceo-blasts-ai-labs-for-creating-a-cybersecurity-crises-then-cashing-in-on-it/",
-      "published": "2026-12-21T21:55:48+00:00",
-      "summary": "Microsoft CEO Satya Nadella criticized AI laboratories for both creating current cybersecurity crises and profiting from them. He expressed these concerns in a blog post on Sunday.",
-      "category": "company-news",
-      "blurb": "In an essay on his personal blog on Sunday, Satya Nadella admonished the AI labs, not just for creating this situation, but for cashing in on the crises of their own making."
-    },
-    {
-      "id": "6ffc80923da9",
-      "title": "This retro-looking Bluetooth speaker from Syitren is my new favorite desktop accessory",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/this-retro-looking-bluetooth-speaker-from-syitren-is-my-new-favorite-desktop-accessory/",
-      "published": "2026-12-21T21:46:02+00:00",
-      "summary": "Syitren has released the N200, a Bluetooth speaker featuring a retro design. It is intended to add an early-Internet-era aesthetic to office desk setups.",
+      "id": "b56e6be5967f",
+      "title": "What is Sleep Mode on your Fitbit and when should you use it?",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354134/what-is-sleep-mode-on-fitbit/",
+      "published": "2026-12-28T23:30:00+00:00",
+      "summary": "This guide explains the Sleep Mode feature on Fitbit devices. It helps users understand how to keep their screen dim while moving during sleep.",
       "category": "hardware",
-      "blurb": "Syitren's N200 Bluetooth speaker will give your office setup a fun, early-Internet-era feel."
+      "blurb": "Keep your screen dim when you toss and turn."
     },
     {
-      "id": "53456defbf44",
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "published": "2026-12-21T21:42:20+00:00",
-      "summary": "The Linux 7.4 kernel update brings HDMI 2.1 support to certain AMD graphics cards, enabling higher resolutions and refresh rates. This update includes features like VRR and Auto Low Latency Mode for an improved display experience.",
+      "id": "a5afb46d3620",
+      "title": "AI\u2019s gift to workers in 2027 could be more security holes to patch",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+      "published": "2026-12-28T22:30:28+00:00",
+      "summary": "AI is shifting labor market demands by squeezing junior programmer roles while increasing the need for cybersecurity experts. Rather than causing job losses, it is creating new challenges in defense and infrastructure.",
+      "category": "ai",
+      "blurb": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats."
+    },
+    {
+      "id": "89a3a6fec923",
+      "title": "Can a word-guessing game keep AI under control?",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+      "published": "2026-12-28T21:27:00+00:00",
+      "summary": "Perplexity is exploring word-guessing games as a metric to evaluate the capabilities of AI models. The article notes that accurately measuring frontier AI performance remains a complex challenge.",
+      "category": "ai",
+      "blurb": "Perplexity offers a way to accurately measure the capabilities of frontier AI models \u2014 but it's not as simple as it sounds."
+    },
+    {
+      "id": "4aeca8392534",
+      "title": "Megaspeed now faces criminal charges in Singapore",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+      "published": "2026-12-28T21:24:37+00:00",
+      "summary": "Singapore has filed criminal charges against Megaspeed regarding the illegal transfer of Nvidia chips worth $162 million. The company is set to appear in court in late February.",
+      "category": "company-news",
+      "blurb": "Singapore has charged Megaspeed, the company tied to the Nvidia scandal, over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from the U.S. export investigation, and the company is due back in court in late February."
+    },
+    {
+      "id": "8c4636dc8cfc",
+      "title": "Don't throw away your old Fitbit: Here's what still works after the Google Health switch",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354155/dont-throw-away-your-old-fitbit/",
+      "published": "2026-12-28T21:00:00+00:00",
+      "summary": "Older Fitbit devices retain core tracking functions through the Google Health app. This guide outlines how to manage these features and reconnect third-party applications.",
+      "category": "hardware",
+      "blurb": "Your old Fitbit still tracks steps, sleep, and heart rate in the Google Health app. Here's what works, what doesn't and how to reconnect third-party apps."
+    },
+    {
+      "id": "c7432ebaf234",
+      "title": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/when-openai-ships-your-roadmap-5-lessons-for-ai-founders-in-2027/",
+      "published": "2026-12-28T20:33:01+00:00",
+      "summary": "As major AI players like OpenAI and Anthropic expand, experts offer five strategic lessons for startup founders. These insights aim to help smaller AI companies remain competitive in 2027.",
+      "category": "ai",
+      "blurb": "As OpenAI and Anthropic expand into new markets, a venture capitalist and two tech executives share five lessons for AI startup founders looking to stay competitive and succeed in 2027."
+    },
+    {
+      "id": "2b84cdcda177",
+      "title": "Talk softly and carry a smart ring? Six dictation gadgets for the new year",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/talk-softly-and-carry-a-smart-ring-six-dictation-gadgets-for-the-new-year/",
+      "published": "2026-12-28T19:41:10+00:00",
+      "summary": "New dictation gadgets are emerging with diverse form factors for the new year. Options include innovative designs like smart rings, keypads, and earbuds.",
+      "category": "hardware",
+      "blurb": "Dictation gadgets are coming in different form factors, like rings, keypads, and earbuds."
+    },
+    {
+      "id": "8491150b8846",
+      "title": "There's a good reason why USBs have decimal point formats",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354156/why-usb-have-decimal-point-formats/",
+      "published": "2026-12-28T19:30:00+00:00",
+      "summary": "USB devices utilize decimal point formats that distinguish their capabilities. This article explains how users can identify and choose the best hardware options based on these labels.",
+      "category": "hardware",
+      "blurb": "Not all USB cords, ports and peripherals are created equal. But there's an easy way to tell which ones are better. Here's the DL on USB numbers."
+    },
+    {
+      "id": "0f71c03a3190",
+      "title": "How Hinge is courting an AI-wary Gen Z",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/28/how-hinge-is-courting-an-ai-wary-gen-z/",
+      "published": "2026-12-28T19:08:14+00:00",
+      "summary": "Hinge is successfully growing by focusing on user-requested features for Gen Z. The strategy includes a cautious approach to AI, improved safety measures in India, and prioritizing the free version of the app.",
+      "category": "company-news",
+      "blurb": "Hinge is still growing while the dating app business struggles, and CEO Jackie Jantos says that comes from focusing on what users want, which includes going easy on AI for a wary Gen Z, beefing up safety in India, and keeping the free version of the app front and center."
+    },
+    {
+      "id": "2aab5c6a6722",
+      "title": "The simple way to stop videos from automatically playing in any browser",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354192/simple-way-stop-autoplay-video-any-browser/",
+      "published": "2026-12-28T19:00:00+00:00",
+      "summary": "Automatic video playback can be a nuisance for users concerned about their privacy. This guide covers how to disable this feature across various web browsers.",
       "category": "software",
-      "blurb": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]"
+      "blurb": "Tired of your watch habits becoming public knowledge? See which browsers allow you to disable video autoplay and which set you up for awkward moments."
     },
     {
-      "id": "28eeadd25a8b",
-      "title": "Less diligence, smaller stakes \u2014 how VC has changed in the last decade",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "published": "2026-12-21T21:41:00+00:00",
-      "summary": "Venture capital practices have evolved over the last decade, with firms moving faster and performing less due diligence. They are increasingly settling for smaller equity stakes in startups despite rising valuations.",
+      "id": "5901619015c3",
+      "title": "5 disadvantages of using an OLED monitor (other than burn-in)",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2343353/disadvantages-of-using-oled-monitor/",
+      "published": "2026-12-28T18:15:00+00:00",
+      "summary": "While OLED monitors are popular upgrades from LCD, there are several drawbacks beyond screen burn-in. Users should consider these factors before purchasing for work or gaming.",
+      "category": "hardware",
+      "blurb": "Looking to make the upgrade from LCD to OLED on your monitor? Whether its for work or play, there are some things to consider."
+    },
+    {
+      "id": "1fa60fdbc277",
+      "title": "The clever trick Costco and other retailers use to sell TVs",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354293/costco-tv-models-different-than-anywhere-else/",
+      "published": "2026-12-28T17:45:00+00:00",
+      "summary": "Retailers like Costco use specific retail tricks when selling televisions. Shoppers are advised to check specific details to understand these differences before making a purchase.",
       "category": "other",
-      "blurb": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune."
+      "blurb": "Costco's TVs look just like the ones at Walmart or Best Buy, but one small detail changes how you shop. Here's what to check before you buy."
     },
     {
-      "id": "3dba3987313e",
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "published": "2026-12-21T21:35:40+00:00",
-      "summary": "OpenAI has introduced a new cybersecurity-focused model designed to assist defenders in patching systems more efficiently. This release follows feedback and complaints from enterprise users regarding current restrictions.",
-      "category": "ai",
-      "blurb": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly."
-    },
-    {
-      "id": "04fa48a65631",
-      "title": "Epic Games bans the use of its game code and content for AI training",
+      "id": "6bbbf4edf17b",
+      "title": "Samsung is bringing an OLED display to CES with an astounding 1,100Hz refresh rate",
       "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2353369/epic-games-bans-the-use-of-its-game-code-and-content-for-ai-training/",
-      "published": "2026-12-21T21:33:20+00:00",
-      "summary": "Epic Games has prohibited the use of its proprietary game code and content for training AI systems. However, the company continues to utilize AI internally for its own development processes.",
-      "category": "ai",
-      "blurb": "But the company's still using AI to make its own stuff."
-    },
-    {
-      "id": "cb715a564bc6",
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "published": "2026-12-21T21:31:09+00:00",
-      "summary": "EV startup Slate Auto has begun production of its low-cost, stripped-down electric pickup truck. The company, which is backed by high-profile investors including Jeff Bezos, emerged from stealth less than two years ago.",
+      "url": "https://www.engadget.com/2357835/samsung-is-bringing-an-oled-display-to-ces-with-an-astounding-1100hz-refresh-rate/",
+      "published": "2026-12-28T17:24:27+00:00",
+      "summary": "Samsung is introducing a new OLED display at CES featuring a 1,100Hz refresh rate. The technology is noted for its impressive but largely unnecessary performance specs.",
       "category": "hardware",
-      "blurb": "EV startup Slate Auto has started production of its stripped-down, low-cost electric truck less than two years after it emerged from stealth. The company, which is backed by billionaire Jeff Bezos and other high-profile firms and individuals, posted a video Monday on X along with the message &#8220;Production is rolling. Next up: your turn to [&#8230;]"
+      "blurb": "It's as cool as it is unnecessary."
     },
     {
-      "id": "0eb25838fefd",
-      "title": "How the RAM crisis is destroying budget-friendly tech",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2347126/how-ram-crisis-destroying-budget-friendly-tech/",
-      "published": "2026-12-21T21:00:00+00:00",
-      "summary": "Rising RAM costs are negatively impacting the availability of affordable technology. This trend suggests that the era of budget-friendly Android smartphones may be coming to an end.",
-      "category": "hardware",
-      "blurb": "The days of the cheap Android smartphone are coming to an end."
-    },
-    {
-      "id": "1d1443ad36a5",
-      "title": "The final images from NASA\u2019s Mars Odyssey orbiter include the crater Curiosity explored",
+      "id": "ffca1c17f501",
+      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
       "source": "The Verge",
-      "url": "https://www.theverge.com/tech/1060449/nasa-mars-odyssey-orbiter-final-images-mission-ended",
-      "published": "2026-12-21T20:50:41+00:00",
-      "summary": "NASA has released the final images captured by the Mars Odyssey orbiter before its mission concluded on December 7th. The collection includes photos of landmarks like the Gale Crater, marking the end of a 25-year mission.",
-      "category": "other",
-      "blurb": "After spending 25 years circling the red planet and capturing over 1.5 million images of its surface and atmosphere, NASA has shared the final images received from the Odyssey orbiter following its mission ending on December 7th. The black-and-white images show landmarks like the Gale Crater where the Curiosity Mars rover landed in 2012 including [&#8230;]"
-    },
-    {
-      "id": "b0e7b232a28f",
-      "title": "Google blames \u2018editorial lapse\u2019 for deleted blog post on AI search and traffic declines",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
-      "published": "2026-12-21T20:14:47+00:00",
-      "summary": "Google attributed the deletion of a recent blog post regarding AI search and traffic declines to an editorial lapse. The company stated the post was framed too broadly and did not align with its official Search team guidance.",
-      "category": "company-news",
-      "blurb": "The company says the since-deleted Google Cloud post was framed too broadly and didn't reflect its Search team's official guidance."
-    },
-    {
-      "id": "03f0f5320e88",
-      "title": "Anthropic releases new Sonnet and Opus models with enhanced 3D skills",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/anthropic-releases-new-sonnet-and-opus-models-with-enhanced-3d-skills/",
-      "published": "2026-12-21T19:30:00+00:00",
-      "summary": "Anthropic has launched updated versions of its Sonnet and Opus AI models, which feature enhanced 3D capabilities. Despite these improvements, the pricing for both models remains unchanged.",
-      "category": "ai",
-      "blurb": "Pricing will remain the same for both models."
-    },
-    {
-      "id": "2f234f5e40a3",
-      "title": "AT&T will pay out millions of dollars following two massive data breaches",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2353080/att-will-pay-out-millions-of-dollars-following-two-massive-data-breaches/",
-      "published": "2026-12-21T19:22:04+00:00",
-      "summary": "AT&T has agreed to pay millions of dollars to settle allegations regarding its failure to protect customer data. This payout follows two significant data breaches experienced by the company.",
-      "category": "company-news",
-      "blurb": "This is to settle allegations that the company failed to protect customer data."
-    },
-    {
-      "id": "60c0e7ed2f24",
-      "title": "Anthropic debuts new models with controversial restrictions on AI research",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "Anthropic has released new Claude 5.6 models while simultaneously implementing controversial restrictions on how their technology can be used for AI research. The company markets these new models as being more capable for professional and coding tasks.",
-      "category": "ai",
-      "blurb": "On Monday, Anthropic introduced two new models - Claude Opus 5.6 and Claude Sonnet 5.6 - and described them as \"smarter models for everyday coding and professional work.\" But the biggest news about the model releases was arguably announced days before: Anthropic is blocking its models from helping with more forms of AI research than [&#8230;]"
-    },
-    {
-      "id": "59ca02661061",
-      "title": "Why this Nintendo handheld console was rarely seen in the US",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346277/why-nintendo-handheld-console-gameboy-light-rarely-seen-in-us/",
-      "published": "2026-12-21T19:00:00+00:00",
-      "summary": "This article explores the history of a rare Nintendo handheld console that was released between the original Gameboy and the Gameboy Color. The device saw very limited distribution within the United States.",
-      "category": "other",
-      "blurb": "Between the Gameboy and the Gameboy Color, there was another variant."
-    },
-    {
-      "id": "3f2e6140e17e",
-      "title": "How much does a refurbished PlayStation 5 typically cost?",
-      "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/",
-      "published": "2026-12-21T18:15:00+00:00",
-      "summary": "This piece examines the cost of refurbished PlayStation 5 consoles. It provides insights into whether buying refurbished is a worthwhile option compared to other purchasing alternatives.",
+      "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+      "published": "2026-12-28T17:16:06+00:00",
+      "summary": "The Apple Watch Series 12 is currently available at a $100 discount at major retailers like Amazon, Best Buy, and Target. It remains a popular option for those seeking a discounted wearable.",
       "category": "hardware",
-      "blurb": "Is a refurbished PS5 worth buying? What are your other options?"
+      "blurb": "If you didn\u2019t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]"
     },
     {
-      "id": "26f65af84593",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "published": "2026-12-21T18:13:37+00:00",
-      "summary": "A Google DeepMind researcher has resigned, citing concerns over the rapid pace of frontier AI development. The researcher is advocating for government intervention to slow development, warning that current safety mechanisms may soon become obsolete.",
-      "category": "ai",
-      "blurb": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI\u2019s rapid advancement, calling for government intervention to slow frontier AI development as existing safety mechanisms risk becoming obsolete."
-    },
-    {
-      "id": "0709c648c56e",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "published": "2026-12-21T18:05:35+00:00",
-      "summary": "OpenAI is actively seeking collaboration partners to test GPT-Ada, a powerful AI model that has not yet been released. This initiative aims to gather feedback on the model's capabilities.",
-      "category": "ai",
-      "blurb": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test."
-    },
-    {
-      "id": "859a6ef5ca0c",
-      "title": "The Kindle Paperwhite is still on sale for an all-time low ahead of Christmas",
-      "source": "The Verge",
-      "url": "https://www.theverge.com/gadgets/1060237/amazon-kindle-paperwhite-13th-gen-holiday-2026-deal-sale",
-      "published": "2026-12-21T17:57:29+00:00",
-      "summary": "Amazon's Kindle Paperwhite is currently available at its lowest price ever, following a $30 discount at major retailers. The promotion comes as shoppers look for last-minute gifts ahead of the holiday season.",
-      "category": "hardware",
-      "blurb": "With Christmas just days away, it\u2019s getting harder to find gifts on sale that\u2019ll actually arrive by Friday, December 25th. Thankfully, some of our favorite gadgets are still on sale, including Amazon\u2019s newest Kindle Paperwhite. Right now, the terrific e-reader is matching its all-time low of $169.99 ($30 off) at Amazon and Best Buy when [&#8230;]"
-    },
-    {
-      "id": "aeb89b9906aa",
-      "title": "5 ways your AirPods changed with iOS 27",
+      "id": "e094679a811e",
+      "title": "How to copy text from photos on your iPhone or Android",
       "source": "Engadget - Technology News & Expert Reviews",
-      "url": "https://www.engadget.com/2346275/ways-airpods-changed-with-ios-27/",
-      "published": "2026-12-21T17:45:00+00:00",
-      "summary": "This article details five specific updates and feature improvements introduced for AirPods with the launch of iOS 27. It outlines how the software update enhances the user experience for the wearable devices.",
+      "url": "https://www.engadget.com/2354292/copy-text-from-photos-on-iphone-and-android/",
+      "published": "2026-12-28T17:15:00+00:00",
+      "summary": "Modern smartphones allow users to copy text directly from photos or videos. This guide provides instructions for utilizing this feature on both iPhone and Android platforms.",
       "category": "software",
-      "blurb": "What new features does iOS 27 bring to your AirPods?"
+      "blurb": "We've come a long way from having to type out text you see in a photo or video. Here's how to grab the text directly, whether you're on Android or iOS."
     },
     {
-      "id": "8f47520dc9a1",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "id": "df8c5ef23fe4",
+      "title": "The pros and cons of enabling XMP or EXPO on your RAM",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354291/enabling-xmp-expo-ram-pros-and-cons/",
+      "published": "2026-12-28T16:45:00+00:00",
+      "summary": "Enabling XMP or EXPO profiles on RAM can improve performance speeds. This article reviews the benefits and potential trade-offs of using these settings.",
+      "category": "hardware",
+      "blurb": "Speed up your RAM without having to shell out for an upgrade"
+    },
+    {
+      "id": "4bb57a671abd",
+      "title": "This car gadget might be illegal to use in your state",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354288/car-gadget-laser-jammer-might-be-illegal-in-your-state/",
+      "published": "2026-12-28T16:15:00+00:00",
+      "summary": "Certain car gadgets related to speed are illegal in various states. However, mobile apps often provide a legal and functional alternative to these hardware devices.",
+      "category": "other",
+      "blurb": "Some states ban this speeding-related device, but fortunately, there's probably already an app on your phone that accomplishes a similar goal."
+    },
+    {
+      "id": "00eef003903e",
+      "title": "The 16 top e-commerce, retail, marketing, advertising, entertainment, and media startups from Disrupt Startup Battlefield",
       "source": "TechCrunch",
-      "url": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "published": "2026-12-21T17:42:29+00:00",
-      "summary": "Proton has launched a new privacy-focused AI translation service that competes with Google Translate. The tool supports 75 languages and promises not to retain user data or utilize it for AI training purposes.",
-      "category": "ai",
-      "blurb": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models."
+      "url": "https://techcrunch.com/2026/12/28/the-16-top-e-commerce-retail-marketing-advertising-entertainment-and-media-startups-from-disrupt-startup-battlefield/",
+      "published": "2026-12-28T16:00:00+00:00",
+      "summary": "TechCrunch has released its list of the 200 selected startups for the Disrupt Startup Battlefield. The list features innovators across e-commerce, media, and marketing.",
+      "category": "company-news",
+      "blurb": "Every year, TechCrunch\u2019s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the e-commerce, retail, ad, and entertainment Startup Battlefield 200 selectees, along with a note on what makes them special."
+    },
+    {
+      "id": "64c11c067fd0",
+      "title": "Springer Nature\u2019s websites have been offline for days after a cyberattack",
+      "source": "The Verge",
+      "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+      "published": "2026-12-28T15:46:39+00:00",
+      "summary": "Springer Nature websites have faced significant downtime following a cyberattack on December 24th. The company is currently investigating the incident and has suspended systems as a precaution.",
+      "category": "company-news",
+      "blurb": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no [&#8230;]"
+    },
+    {
+      "id": "1a434cb547e1",
+      "title": "7 things you can do with your iPhone while it's locked",
+      "source": "Engadget - Technology News & Expert Reviews",
+      "url": "https://www.engadget.com/2354287/iphone-locked-screen-features-things-can-do/",
+      "published": "2026-12-28T15:45:00+00:00",
+      "summary": "iPhones offer several features that remain accessible even when the device is locked. Users should be aware of what information and tools can be accessed without an unlock code.",
+      "category": "software",
+      "blurb": "There are a surprisingly large number of things somebody could do and see on your iPhone without unlocking it. Some are helpful, but others not so much."
     }
   ]
 }
